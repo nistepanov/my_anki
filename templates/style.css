@@ -181,14 +181,9 @@
   padding: 0.22rem 0.6rem;
   text-transform: uppercase;
 }
-.badge[hidden] { display: none; }
 .badge-cefr[data-level^="A"] { color: var(--early); }
 .badge-cefr[data-level^="B"] { color: var(--middling); }
 .badge-cefr[data-level^="C"] { color: var(--advanced); }
-.badge-maturity[data-state="new"] { color: var(--accent); }
-.badge-maturity[data-state="learning"] { color: var(--middling); }
-.badge-maturity[data-state="young"] { color: var(--muted); }
-.badge-maturity[data-state="mature"] { color: var(--early); }
 
 .meta {
   border-top: 1px solid var(--line);
@@ -241,7 +236,7 @@
    punctuation and alignment where a reader of that script expects them, and costs nothing for a
    language that runs the same way as the rest of the card. */
 .translation, .prompt, .cue-translation, .sentence-gloss, .native, .gloss,
-.section-label, .ask, .badge-maturity {
+.section-label, .ask {
   unicode-bidi: plaintext;
 }
 /* A speech tag no client replaced stays as bare text; hide it, keep the play button an app puts in its place. */

@@ -35,8 +35,6 @@ LABEL_PATTERN = re.compile(r'%%(\w+)%%')
 PLACEHOLDER_PATTERN = re.compile(r'\{\{([^{}]+)\}\}')
 # Anki fills these itself; a note type that declares them as fields is rejected.
 BUILT_IN_PLACEHOLDERS = frozenset({'FrontSide', 'Tags', 'Type', 'Deck', 'Subdeck', 'Card', 'CardFlag'})
-# Both card types need the same script, and a copy in each is a fix that lands in only one.
-INCLUDE_PATTERN = re.compile(r'%%include:([\w.]+)%%')
 
 # Stands in for a letter the learner still has to produce; a dot reads as a gap, a dash as a
 # hyphen the word might actually contain.
@@ -103,12 +101,7 @@ class CardDesign:
 
     def _read(self, *, name: str) -> str:
         text = self._file(name=name).read_text(encoding='utf-8')
-        # Includes resolve first, so a label inside an included file is substituted too.
-        text = INCLUDE_PATTERN.sub(lambda match: self._include(name=match.group(1)), text)
         return LABEL_PATTERN.sub(lambda match: self._labels.get(match.group(1), match.group(1)), text)
-
-    def _include(self, *, name: str) -> str:
-        return self._file(name=name).read_text(encoding='utf-8').strip()
 
     def as_create_payload(self) -> typing.List[dict]:
         return [{'Name': name, **sides} for name, sides in self.templates.items()]

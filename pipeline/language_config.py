@@ -48,20 +48,16 @@ LANGUAGE_FACTS = {
 SECTION_LABELS = {
     'ru': {'examples': 'Примеры', 'synonyms': 'Синонимы', 'antonyms': 'Антонимы', 'forms': 'Формы', 'figurative': 'В переносном смысле',
            'senses': 'Другие значения', 'check_native': 'проверить перевод', 'guess': 'Какое это слово?',
-           'read_from_context': 'Что значит выделенное слово?',
-           'new': 'Новая', 'learning': 'Учится', 'young': 'Молодая', 'mature': 'Зрелая', 'days': 'д'},
+           'read_from_context': 'Что значит выделенное слово?'},
     'en': {'examples': 'Examples', 'synonyms': 'Synonyms', 'antonyms': 'Antonyms', 'forms': 'Forms', 'figurative': 'Figuratively',
            'senses': 'Other meanings', 'check_native': 'check the translation', 'guess': 'Which word is it?',
-           'read_from_context': 'What does the marked word mean?',
-           'new': 'New', 'learning': 'Learning', 'young': 'Young', 'mature': 'Mature', 'days': 'd'},
+           'read_from_context': 'What does the marked word mean?'},
     'pl': {'examples': 'Przykłady', 'synonyms': 'Synonimy', 'antonyms': 'Antonimy', 'forms': 'Formy', 'figurative': 'W przenośni',
            'senses': 'Inne znaczenia', 'check_native': 'sprawdź tłumaczenie', 'guess': 'Jakie to słowo?',
-           'read_from_context': 'Co znaczy zaznaczone słowo?',
-           'new': 'Nowa', 'learning': 'W nauce', 'young': 'Młoda', 'mature': 'Dojrzała', 'days': 'd'},
+           'read_from_context': 'Co znaczy zaznaczone słowo?'},
     'ar': {'examples': 'أمثلة', 'synonyms': 'مرادفات', 'antonyms': 'أضداد', 'forms': 'الصيغ', 'figurative': 'مجازا',
            'senses': 'معان أخرى', 'check_native': 'تحقق من الترجمة', 'guess': 'ما هي الكلمة؟',
-           'read_from_context': 'ما معنى الكلمة المحددة؟',
-           'new': 'جديدة', 'learning': 'قيد التعلم', 'young': 'حديثة', 'mature': 'راسخة', 'days': 'ي'},
+           'read_from_context': 'ما معنى الكلمة المحددة؟'},
 }
 # Scripts written right to left. The card marks the blocks holding this language's text, so a
 # translation stays readable beside target-language text that runs the other way.
